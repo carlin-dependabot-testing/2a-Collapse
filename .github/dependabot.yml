@@ -1,3 +1,8 @@
+# Test of org-wide Dependabot defaults: this file is carlin-dependabot-testing/2a-Collapse's
+# .github/dependabot.yml merged with carlin-dependabot-testing/.github/dependabot-defaults.yml
+# (carlin-dependabot-testing/.github@6f1a3bfa0374e375f536bacbaee45d0b829ca452) by the development prototype.
+# Org keys left out for this experiment: labels.
+# The original file is restored after the test.
 version: 2
 updates:
 - package-ecosystem: bundler
@@ -5,8 +10,16 @@ updates:
   schedule:
     interval: daily
   open-pull-requests-limit: 10
+  cooldown:
+    default-days: 7
 - package-ecosystem: github-actions
   directory: "/"
   schedule:
     interval: daily
   open-pull-requests-limit: 10
+  cooldown:
+    default-days: 7
+  groups:
+    actions:
+      patterns:
+      - "*"
