@@ -41,7 +41,7 @@ gem "pundit"
 gem "rolify"
 
 # Mejor gestión de respuestas API
-gem "responders", "~> 3.0"
+gem "responders", "~> 3.2"
 
 # CORS para permitir conexiones API externas
 gem "rack-cors"
